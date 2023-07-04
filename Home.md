@@ -9,3 +9,5 @@ JunLang使用C++进行开发，
 * 变量系统
 
 那么，如何用JunLang进行开发呢？让我们来看看吧！
+
+本教程使用 _Windows10_ + _NotepadNext_ 作为开发环境
