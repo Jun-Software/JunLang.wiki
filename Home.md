@@ -1,4 +1,6 @@
 # JunLang语言教程
+（本教程使用 _Windows10_ 系统）
+
 欢迎来到JunLang语言教程，
 
 JunLang使用C++进行开发，
@@ -10,6 +12,3 @@ JunLang使用C++进行开发，
 
 那么，如何用JunLang进行开发呢？让我们来看看吧！
 
-本教程使用 _Windows10_ + _[NotepadNext](https://github.com/dail8859/NotepadNext)_ 作为开发环境。
-
-1. 
