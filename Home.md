@@ -1,11 +1,11 @@
 # JunLang语言教程
-（本教程使用 _Windows10_ 系统）
+（本教程适用于v1.11-Update-1）
 
 欢迎来到JunLang语言教程，
 
 JunLang使用C++进行开发，
 
-目前(v1.11)JunLang具有5个功能：
+目前JunLang具有5个功能：
 * 解析功能
 * 输出功能
 * 变量功能
