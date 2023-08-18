@@ -1,20 +1,15 @@
 # JunLang语言教程
-（本教程适用于v1.14.1）
+> ### JunLang Docs
+
+（本教程适用于v1.14.3）
+> This docs is applies to v1.14.3.
 
 欢迎来到JunLang语言教程，
+> Welcome to JunLang Docs.
 
 JunLang使用C++进行开发，
-
-目前JunLang具有6个功能：
-* 解析功能
-* 输出功能
-* 变量功能
-* 输入功能
-* 数学运算功能
-* 逻辑运算功能
-
-（按添加时间先后排序）
+> JunLang uses C++ for development.
 
 
 那么，如何用JunLang进行开发呢？让我们来看看吧！
-
+> How to develop with JunLang? Let's take a look!
