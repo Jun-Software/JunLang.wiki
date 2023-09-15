@@ -1,8 +1,8 @@
 # JunLang语言教程
 > ### JunLang Docs
 
-（本教程适用于v1.14.4）
-> This docs is applies to v1.14.4.
+（本教程适用于v1.14.5）
+> This docs is applies to v1.14.5.
 
 欢迎来到JunLang语言教程，
 > Welcome to JunLang Docs.
