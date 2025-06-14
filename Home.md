@@ -4,6 +4,9 @@
 一个简洁的编程语言
 > A simple programme langugage.
 
+下载：[Github](https://github.com/Jun-Software/JunLang/releases)
+> Download: [Github](https://github.com/Jun-Software/JunLang/releases)
+
 # JunLang语言教程
 > ### JunLang Docs
 
