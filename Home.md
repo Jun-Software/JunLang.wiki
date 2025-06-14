@@ -1,3 +1,9 @@
+# JunLang
+> ## JunLang
+
+一个简洁的编程语言
+> A simple programme langugage.
+
 # JunLang语言教程
 > ### JunLang Docs
 
